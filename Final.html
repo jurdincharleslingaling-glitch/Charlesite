@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charlesite</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+    nav {
+      background: #020617;
+      padding: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    nav a {
+      color: #38bdf8;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+    nav a:hover {
+      background: #1e293b;
+    }
+    section {
+      display: none;
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section.active {
+      display: block;
+    }
+    h1 {
+      color: #38bdf8;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+    .image-slot {
+      border: 2px dashed #38bdf8;
+      padding: 40px;
+      text-align: center;
+      margin: 10px 0;
+      border-radius: 10px;
+      color: #94a3b8;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+    .large {
+      grid-column: span 2;
+      padding: 60px;
+    }
+  </style>
+  <script>
+    function showPage(id) {
+      document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</head>
+<body>
+
+<nav>
+  <a href="#" onclick="showPage('home')">Home</a>
+  <a href="#" onclick="showPage('about')">About Me</a>
+  <a href="#" onclick="showPage('social')">Social Media</a>
+  <a href="#" onclick="showPage('environment')">My Environment</a>
+  <a href="#" onclick="showPage('goals')">My Goals</a>
+  <a href="#" onclick="showPage('future')">My Future Me</a>
+  <a href="#" onclick="showPage('photo')">Street Photography</a>
+  <a href="#" onclick="showPage('brand')">Brand & Logo</a>
+  <a href="#" onclick="showPage('thanks')">Thank You</a>
+</nav>
+
+<section id="home" class="active">
+  <h1>Homepage</h1>
+  <div class="card">Welcome to my personal website! In this site, you'll get a chance to know me better than what I show in personal.</div>
+</section>
+
+<section id="about">
+  <h1>About Me</h1>
+  <div class="card">
+    <p><strong>Name:</strong> Lingaling, Jurdin Charles Dayao</p>
+	<p><strong>Birthday:</strong> October 13, 2007</p>
+	<p><strong>Zodiac Sign:</strong> Libra</p>
+	<p><strong>Age:</strong> 18 years old</p>
+    <p><strong>Address:</strong> Southville 8, San Isidro, Montalban, Rizal</p>
+    <p><strong>Hobbies:</strong> Watching Animes, Listening to Music, Biking, Chess</p>
+    <p><strong>Favorite Fruits:</strong> Apple and Watermelon</p>
+    <p><strong>Favorite Color:</strong> Black</p>
+	<p><strong>Favorite Musics:</strong> TACWM,One More Light, Racing Through the Night</p>
+  </div>
+</section>
+
+<section id="social">
+  <h1>Social Media</h1>
+  <div class="card">
+  <p>📘 Facebook: 
+  <a href="https://www.facebook.com/Jurdin.Charles.Dayao.Lingaling" target="_blank">
+  My Facebook Profile
+</a>
+</p>
+  </div>
+</section>
+
+<section id="environment">
+  <h1>My Environment</h1>
+  <div class="card">
+   <div style="display:flex; gap:20px; align-items:flex-start; flex-wrap:wrap;">
+
+  <img src="Environment.jpg" style="width:300px; border-radius:10px;">
+
+  <p style="max-width:500px; line-height:1.6;">
+    In this place where I grew up since Grade 7, the community is peaceful with a little bit of chismosas but still having this kind of environment makes me feel at peace. There's also some kids who I can trust and command them to buy me something. Overall, this community is peaceful and has unity.
+  </p>
+
+</div>
+  </div>
+</section>
+
+<section id="goals">
+  <h1>My Goals</h1>
+  <div class="card">My goal is to graduate in college and start a career. I am also thinking about building a business to have extra income.</div>
+</section>
+
+<section id="future">
+  <h1>My Future Me</h1>
+  <div class="card">I see myself as a well respected teacher like my Mom, having a lot of friends and colleagues. I chose on being a teacher because by watching my students being happy in their childhood makes me feel jealous but at the same time, I'm also happy for them.</div>
+</section>
+
+<section id="photo">
+  <h1>Street Photography</h1>
+  <div class="card grid">
+    <img src="StreetPhotographyMain.jpg" style="width:100%; border-radius:10px;">
+      <ul style="margin-top:10px; font-size:14px; line-height:1.8; padding-left:20px;">
+  <li><strong>What story does your photo tell?</strong> – It shows students discussing with each other and entering/exiting the school campus.</li>
+
+  <li><strong>Why did you choose this subject?</strong> – Because it shows the daily life of students.</li>
+
+  <li><strong>What elements make your photo effective?</strong> – Lighting and timing.</li>
+
+  <li><strong>What challenges did you encounter while taking the photo?</strong> – Taking the photo without being seen since it is supposed to be a stolen shot.</li>
+
+  <li><strong>How can you improve your shot next time?</strong> – By finding a better camera lens.</li>
+</ul>
+    </div>
+	<p style="margin-top:10px; font-size:14px;">Other Photos.</p>
+   <img src="StreetPhotography2.jpg" style="width:10%; border-radius:10px;">
+    <img src="StreetPhotography3.jpg" style="width:10%; border-radius:10px;">
+   <img src="StreetPhotography4.jpg" style="width:10%; border-radius:10px;">
+  <img src="StreetPhotography5.jpg" style="width:10%; border-radius:10px;">
+  </div>
+</section>
+
+<section id="brand">
+  <h1>Brand & Logo</h1>
+  <div class="card">
+   <div style="display:flex; gap:20px; align-items:flex-start; flex-wrap:wrap;">
+
+  <!-- Logo Image -->
+  <img src="FlanDeCalabazaLogo.jpg" style="width:300px; border-radius:10px;">
+
+  <!-- Description -->
+  <p style="max-width:500px; line-height:1.6;">
+    As you can see on my logo, there's a leche flan in the middle which is my favorite dessert. I tried combining squash and leche flan and it was so dang good so that is my inspiration for this logo. I used the Spanish word <strong>"Flan De Calabaza"</strong> because leche flan is from Spain.
+  </p>
+
+</div>
+</section>
+
+<section id="thanks">
+  <h1>Thank You</h1>
+  <div class="card">Thank you for visiting my website! I hope you guys learned more about me, until we meet again!!</div>
+</section>
+
+</body>
+</html>
